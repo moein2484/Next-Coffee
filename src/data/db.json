@@ -1,0 +1,227 @@
+{
+  "menu": [
+    {
+      "id": "1",
+      "title": "Black Coffee",
+      "price": 5,
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo guberg sea et et lorem dolor",
+      "score": 5,
+      "off": 0,
+      "type": "cold",
+      "img": "/images/menu-1.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Hot Chocolete",
+      "price": 4,
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo guberg sea et et lorem dolor",
+      "score": 4.4,
+      "off": 0,
+      "type": "hot",
+      "img": "/images/menu-2.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Ice Cream",
+      "price": 6,
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo guberg sea et et lorem dolor",
+      "score": 4.9,
+      "off": 0,
+      "type": "cold",
+      "img": "/images/menu-3.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Tea",
+      "price": 3,
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo guberg sea et et lorem dolor",
+      "score": 5,
+      "off": 0,
+      "type": "hot",
+      "img": "/images/menu-4.jpeg"
+    },
+    {
+      "id": "5",
+      "title": "Chocolate Milk",
+      "price": 4,
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo guberg sea et et lorem dolor",
+      "score": 4.8,
+      "off": 0,
+      "type": "hot",
+      "img": "/images/menu-5.jpeg"
+    },
+    {
+      "id": "6",
+      "title": "Banana Milk",
+      "price": 12,
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo guberg sea et et lorem dolor",
+      "score": 4.9,
+      "off": 0,
+      "type": "cold",
+      "img": "/images/menu-6.jpeg"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Fastest Door Delivery",
+      "img": "/images/service-1.jpg",
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor",
+      "icon": "faTruck"
+    },
+    {
+      "id": "2",
+      "title": "Fastest Door Delivery",
+      "img": "/images/service-2.jpg",
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor",
+      "icon": "faCoffee"
+    },
+    {
+      "id": "3",
+      "title": "Best Quality Coffee",
+      "img": "/images/service-3.jpg",
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor",
+      "icon": "faAward"
+    },
+    {
+      "id": "4",
+      "title": "Online Table Booking",
+      "img": "/images/service-4.jpg",
+      "desc": "Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor",
+      "icon": "faTable"
+    }
+  ],
+  "newsLetters": [
+    {
+      "id": "1",
+      "email": "amin@gmail.com"
+    },
+    {
+      "id": "2",
+      "email": "qadir@gmail.com"
+    },
+    {
+      "email": "mohammadmoeindehghan1384@gmail.com",
+      "id": "DewtnfKwTdI"
+    }
+  ],
+  "comment": [
+    {
+      "id": "1",
+      "username": "Q_Yolme",
+      "body": "Perfect Coffee :))",
+      "productID": 1,
+      "score": 5
+    },
+    {
+      "id": "2",
+      "username": "Amin_Saeedi",
+      "body": "Perfect Coffee :))",
+      "productID": 2,
+      "score": 4.5
+    }
+  ],
+  "reserve": [
+    {
+      "id": "1",
+      "date": "monday",
+      "email": "mohammadmoeindehghan1384@gmail.com",
+      "name": "moein",
+      "persson": "1",
+      "time": "14:45"
+    },
+    {
+      "name": "reza",
+      "email": "mohammehghan1384@gmail.com",
+      "date": "sonday",
+      "time": "12:12",
+      "persson": "1",
+      "id": "YxeIsGPMKhs"
+    },
+    {
+      "name": "reza",
+      "email": "mohammehghan1384@gmail.com",
+      "date": "sonday",
+      "time": "12:12",
+      "persson": "1",
+      "id": "rsPkRSUbjmw"
+    },
+    {
+      "name": "qwer",
+      "email": "qwewr",
+      "date": "qwer",
+      "time": "qewre",
+      "persson": "3",
+      "id": "3XyuouBohBE"
+    },
+    {
+      "name": "qwer",
+      "email": "qwer",
+      "date": "qwer",
+      "time": "qwer",
+      "persson": "2",
+      "id": "zbOpMwpz31c"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "username": "Q_Yolme",
+      "productID": 1,
+      "body": "Wonderful coffee ❤️",
+      "profile": "/images/testimonial-1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "Amin Saeedi",
+      "productID": 2,
+      "body": "Perfect coffee 🙋‍♂️❤️",
+      "profile": "/images/testimonial-2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "Sasan Moqaddas",
+      "productID": 1,
+      "body": "Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr eirmod clita lorem. Dolor tempor ipsum sanct clita",
+      "profile": "/images/testimonial-3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "Alireza Rezaei",
+      "productID": 2,
+      "body": "Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr eirmod clita lorem. Dolor tempor ipsum sanct clita",
+      "profile": "/images/testimonial-4.jpg"
+    },
+    {
+      "id": "5",
+      "username": "Mmd Mohammadi",
+      "productID": 1,
+      "body": "Sed ea amet kasd elitr stet, stet rebum et ipsum est duo elitr eirmod clita lorem. Dolor tempor ipsum sanct clita",
+      "profile": "/images/testimonial-4.jpg"
+    }
+  ],
+  "messages": [
+    {
+      "username": "Amin Saeedi",
+      "email": "amin@gmail.com",
+      "subject": "React Native",
+      "body": "Hi, Please teach react native course 🙏❤️",
+      "id": "1"
+    },
+    {
+      "username": "Qadir Yolme",
+      "email": "qYolme@gmail.com",
+      "subject": "Test",
+      "body": "Hi. This is a test message ❤️",
+      "id": "2"
+    },
+    {
+      "username": "moein",
+      "email": "dehghan",
+      "subject": "test",
+      "body": "ksjbcksjbc",
+      "id": "ATnlNeCObF8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
